@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Advokat Miloš Bojković | Advokatska kancelarija Beograd</title>
+
+  <meta name="description"
+    content="Advokatska kancelarija Miloš Bojković pruža pravne usluge fizičkim i pravnim licima u Beogradu i širom Srbije. Građansko, privredno, krivično i imovinsko pravo." />
+
+  <meta name="keywords"
+    content="advokat Beograd, advokatska kancelarija, pravna pomoć, građansko pravo, krivično pravo, privredno pravo, Miloš Bojković" />
+
+  <meta name="author" content="Advokatska kancelarija Miloš Bojković" />
+
+  <meta property="og:title" content="Advokat Miloš Bojković" />
+  <meta property="og:description"
+    content="Profesionalna pravna pomoć za fizička i pravna lica u Srbiji." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon"
+    href="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Schema.org SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Advokatska kancelarija Miloš Bojković",
+    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f",
+    "telephone": "+381641234567",
+    "email": "kontakt@bojkovic-law.rs",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bulevar kralja Aleksandra 125",
+      "addressLocality": "Beograd",
+      "addressCountry": "RS"
+    }
+  }
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --primary: #0f172a;
+      --secondary: #1e293b;
+      --accent: #c7a76c;
+      --light: #f8fafc;
+      --white: #ffffff;
+      --text: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+      --radius: 22px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: auto;
+    }
+
+    section {
+      padding: 100px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-header h2 {
+      font-family: "Playfair Display", serif;
+      color: var(--primary);
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 18px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      max-width: 720px;
+      margin: auto;
+    }
+
+    /* HEADER */
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+    }
+
+    .navbar {
+      height: 86px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 1.1rem;
+    }
+
+    .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--primary), #243b63);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 1.2rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--primary);
+      font-weight: 600;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0%;
+      height: 2px;
+      background: var(--accent);
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .mobile-btn {
+      display: none;
+      font-size: 1.4rem;
+      cursor: pointer;
+      color: var(--primary);
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: 120px;
+      background:
+        linear-gradient(to right, rgba(255,255,255,0.96), rgba(255,255,255,0.92)),
+        url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1974&auto=format&fit=crop') center/cover;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(3rem, 6vw, 5rem);
+      line-height: 1.1;
+      color: var(--primary);
+      margin-bottom: 28px;
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 40px;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 28px;
+      border-radius: 14px;
+      font-weight: 700;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-secondary {
+      border: 1px solid var(--border);
+      background: white;
+      color: var(--primary);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+    }
+
+    .hero-card {
+      background: white;
+      border-radius: var(--radius);
+      padding: 40px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(15, 23, 42, 0.06);
+    }
+
+    .hero-card img {
+      border-radius: 18px;
+      margin-bottom: 24px;
+    }
+
+    .hero-card h3 {
+      color: var(--primary);
+      margin-bottom: 14px;
+      font-size: 1.5rem;
+    }
+
+    /* CARDS */
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 26px;
+    }
+
+    .card {
+      background: white;
+      border-radius: var(--radius);
+      padding: 34px;
+      border: 1px solid rgba(15, 23, 42, 0.06);
+      box-shadow: var(--shadow);
+      transition: 0.35s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card i {
+      font-size: 2rem;
+      color: var(--accent);
+      margin-bottom: 22px;
+    }
+
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 14px;
+      font-size: 1.3rem;
+    }
+
+    /* BIO */
+
+    .bio-wrapper {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .bio-wrapper img {
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .bio-content h2 {
+      font-family: "Playfair Display", serif;
+      color: var(--primary);
+      font-size: 2.8rem;
+      margin-bottom: 24px;
+    }
+
+    .bio-content p {
+      margin-bottom: 18px;
+      color: var(--text);
+    }
+
+    .bio-list {
+      margin-top: 26px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .bio-list div {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-weight: 500;
+    }
+
+    .bio-list i {
+      color: var(--accent);
+    }
+
+    /* CONSULTATIONS */
+
+    .pricing {
+      background: linear-gradient(180deg, #ffffff, #f5f7fb);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .price-card {
+      background: white;
+      border-radius: var(--radius);
+      padding: 42px 34px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(15, 23, 42, 0.06);
+      text-align: center;
+      position: relative;
+    }
+
+    .popular {
+      border: 2px solid var(--accent);
+    }
+
+    .badge {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--accent);
+      color: var(--primary);
+      font-size: 0.85rem;
+      padding: 8px 16px;
+      border-radius: 100px;
+      font-weight: 700;
+    }
+
+    .price-card h3 {
+      color: var(--primary);
+      margin-bottom: 14px;
+      font-size: 1.5rem;
+    }
+
+    .price {
+      font-size: 3rem;
+      color: var(--primary);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .price-card ul {
+      list-style: none;
+      margin: 30px 0;
+      display: grid;
+      gap: 14px;
+      color: var(--muted);
+    }
+
+    /* CONTACT */
+
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .contact-card {
+      background: white;
+      padding: 40px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 18px;
+      margin-bottom: 28px;
+      align-items: flex-start;
+    }
+
+    .contact-item i {
+      font-size: 1.2rem;
+      color: var(--accent);
+      margin-top: 4px;
+    }
+
+    .contact-item h4 {
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .map iframe {
+      width: 100%;
+      min-height: 100%;
+      border: none;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: var(--primary);
+      color: rgba(255,255,255,0.8);
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    footer h3 {
+      color: white;
+      margin-bottom: 12px;
+    }
+
+    /* MOBILE */
+
+    @media(max-width: 950px) {
+
+      .hero-grid,
+      .bio-wrapper,
+      .contact-wrapper {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        text-align: center;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 86px;
+        right: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 24px;
+        display: none;
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .mobile-btn {
+        display: block;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+    <div class="container navbar">
+
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <i class="fa-solid fa-scale-balanced"></i>
+        </div>
+
+        <div>
+          Advokat<br>
+          Miloš Bojković
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#usluge">Oblasti rada</a></li>
+        <li><a href="#biografija">Biografija</a></li>
+        <li><a href="#konsultacije">Konsultacije</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <div class="mobile-btn" id="mobileBtn">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="container hero-grid">
+
+      <div class="hero-content">
+
+        <h1>
+          Stručna pravna zaštita za građane i kompanije
+        </h1>
+
+        <p>
+          Advokatska kancelarija Miloš Bojković pruža profesionalne pravne
+          usluge u oblasti građanskog, privrednog, imovinskog i krivičnog prava.
+          Fokus kancelarije je na efikasnim rešenjima, pravnoj sigurnosti i
+          dugoročnoj zaštiti interesa klijenata.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#kontakt" class="btn btn-primary">
+            <i class="fa-solid fa-phone"></i>
+            Kontaktirajte kancelariju
+          </a>
+
+          <a href="#konsultacije" class="btn btn-secondary">
+            <i class="fa-solid fa-calendar-check"></i>
+            Konsultacije
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="hero-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1974&auto=format&fit=crop"
+          alt="Advokatska kancelarija">
+
+        <h3>Profesionalnost i poverenje</h3>
+
+        <p>
+          Individualan pristup svakom predmetu, transparentna komunikacija i
+          posvećenost zaštiti prava klijenata.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+
+  <section id="usluge">
+
+    <div class="container">
+
+      <div class="section-header">
+        <h2>Oblasti rada</h2>
+
+        <p>
+          Pravna podrška fizičkim i pravnim licima u različitim oblastima prava.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+
+        <div class="card">
+          <i class="fa-solid fa-scale-balanced"></i>
+          <h3>Građansko pravo</h3>
+          <p>
+            Parnični postupci, naknada štete, obligacioni odnosi i ugovorno pravo.
+          </p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-building"></i>
+          <h3>Privredno pravo</h3>
+          <p>
+            Pravna podrška kompanijama, osnivanje društava i poslovni ugovori.
+          </p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-house"></i>
+          <h3>Imovinsko pravo</h3>
+          <p>
+            Kupoprodaja nepokretnosti, provera dokumentacije i zaštita vlasništva.
+          </p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-gavel"></i>
+          <h3>Krivično pravo</h3>
+          <p>
+            Odbrana okrivljenih i zastupanje oštećenih u krivičnim postupcima.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- BIO -->
+
+  <section id="biografija">
+
+    <div class="container">
+
+      <div class="bio-wrapper">
+
+        <img
+          src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1974&auto=format&fit=crop"
+          alt="Advokat Miloš Bojković">
+
+        <div class="bio-content">
+
+          <h2>Biografija advokata</h2>
+
+          <p>
+            Miloš Bojković diplomirao je na Pravnom fakultetu Univerziteta u
+            Beogradu, nakon čega je profesionalnu karijeru započeo u renomiranoj
+            advokatskoj kancelariji specijalizovanoj za privredno i građansko pravo.
+          </p>
+
+          <p>
+            Tokom višegodišnje prakse zastupao je domaća privredna društva,
+            preduzetnike i fizička lica pred sudovima i državnim organima širom Srbije.
+          </p>
+
+          <p>
+            Poseban fokus rada kancelarije usmeren je na pružanje pravno sigurnih,
+            praktičnih i efikasnih rešenja uz visok nivo profesionalne etike i
+            poverljivosti.
+          </p>
+
+          <div class="bio-list">
+
+            <div>
+              <i class="fa-solid fa-check"></i>
+              Više od 10 godina iskustva u advokaturi
+            </div>
+
+            <div>
+              <i class="fa-solid fa-check"></i>
+              Zastupanje fizičkih i pravnih lica
+            </div>
+
+            <div>
+              <i class="fa-solid fa-check"></i>
+              Iskustvo u pregovorima i sudskim postupcima
+            </div>
+
+            <div>
+              <i class="fa-solid fa-check"></i>
+              Profesionalna i diskretna komunikacija
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRICING -->
+
+  <section class="pricing" id="konsultacije">
+
+    <div class="container">
+
+      <div class="section-header">
+
+        <h2>Konsultacije i usluge</h2>
+
+        <p>
+          Informativni pregled osnovnih konsultantskih usluga kancelarije.
+        </p>
+
+      </div>
+
+      <div class="pricing-grid">
+
+        <div class="price-card">
+
+          <h3>Osnovne konsultacije</h3>
+
+          <div class="price">5.000 RSD</div>
+
+          <ul>
+            <li>Pravni savet</li>
+            <li>Analiza problema</li>
+            <li>Konsultacije do 45 minuta</li>
+          </ul>
+
+          <a href="#kontakt" class="btn btn-secondary">
+            Zakaži termin
+          </a>
+
+        </div>
+
+        <div class="price-card popular">
+
+          <div class="badge">Najčešći izbor</div>
+
+          <h3>Poslovne konsultacije</h3>
+
+          <div class="price">12.000 RSD</div>
+
+          <ul>
+            <li>Pravna analiza dokumentacije</li>
+            <li>Ugovori i poslovni odnosi</li>
+            <li>Podrška kompanijama</li>
+          </ul>
+
+          <a href="#kontakt" class="btn btn-primary">
+            Kontaktirajte nas
+          </a>
+
+        </div>
+
+        <div class="price-card">
+
+          <h3>Zastupanje pred sudom</h3>
+
+          <div class="price">Po dogovoru</div>
+
+          <ul>
+            <li>Sudski postupci</li>
+            <li>Priprema dokumentacije</li>
+            <li>Kompletno pravno zastupanje</li>
+          </ul>
+
+          <a href="#kontakt" class="btn btn-secondary">
+            Više informacija
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="kontakt">
+
+    <div class="container">
+
+      <div class="section-header">
+
+        <h2>Kontakt informacije</h2>
+
+        <p>
+          Za pravne konsultacije i zakazivanje termina kontaktirajte kancelariju.
+        </p>
+
+      </div>
+
+      <div class="contact-wrapper">
+
+        <div class="contact-card">
+
+          <div class="contact-item">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <div>
+              <h4>Adresa</h4>
+              <p>Bulevar kralja Aleksandra 125, Beograd, Srbija</p>
+            </div>
+
+          </div>
+
+          <div class="contact-item">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <div>
+              <h4>Telefon</h4>
+              <p>+381 64 123 45 67</p>
+            </div>
+
+          </div>
+
+          <div class="contact-item">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <div>
+              <h4>E-mail</h4>
+              <p>kontakt@bojkovic-law.rs</p>
+            </div>
+
+          </div>
+
+          <div class="contact-item">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <div>
+              <h4>Radno vreme</h4>
+              <p>Ponedeljak – Petak | 09:00 – 17:00</p>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="map">
+
+          <iframe
+            src="https://www.google.com/maps?q=Beograd&output=embed"
+            loading="lazy">
+          </iframe>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <div class="container">
+
+      <h3>Advokatska kancelarija Miloš Bojković</h3>
+
+      <p>
+        Profesionalne pravne usluge za građane i kompanije u Srbiji.
+      </p>
+
+      <p style="margin-top: 12px;">
+        © 2026 Sva prava zadržana.
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+
+  <script>
+
+    const mobileBtn = document.getElementById("mobileBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    mobileBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+      });
+    });
+
+  </script>
+
+</body>
+
+</html>
